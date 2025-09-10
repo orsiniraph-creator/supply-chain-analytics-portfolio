@@ -1,0 +1,5 @@
+"# Supply Chain Analytics Portfolio" 
+"This portfolio contains 3 projects:" 
+"1. Inventory Optimization Analysis" 
+"2. Supplier Performance Dashboard" 
+"3. Transportation Cost Reduction Study" 
